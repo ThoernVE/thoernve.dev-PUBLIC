@@ -1,67 +1,70 @@
-Thoernve.dev – Personal Portfolio & Homepage
+#  Thoernve.dev – Personal Portfolio & Homepage
 
-<!-- Replace with a real screenshot hosted on your site -->
+##  Overview
+This project is my **personal portfolio website**, built to showcase my work as a junior software developer.  
+It serves as both an online resume and a place to share:
 
-📖 Overview
+- Selected projects
+- My development philosophy
+- Ways to get in touch
 
-This project is my personal portfolio website, built to showcase my work as a junior software developer.
-It serves as both an online resume and a place to share selected projects, my development philosophy, and a way to get in touch.
+The source code for this site is **kept private**, but this README serves as an overview of the project and the technologies behind it.
 
-The source code for this site is kept private, but this README serves as an overview of the project and the technologies behind it.
+---
 
-✨ Features
+##  Features
+-  **Landing Page** – clean, professional hero section  
+-  **Portfolio Showcase** – selected projects with descriptions & screenshots  
+-  **About Me** – background, skills, and development philosophy  
+-  **Contact Page** – functional form + external links (LinkedIn, GitHub, email)  
+-  **Privacy Policy** – professionalism and compliance  
+-  **Responsive Design** – works seamlessly on desktop & mobile  
+-  **Clean Code & Maintainability** – user-first design, long-term maintainable structure  
 
-Landing Page with a clean, professional hero section
+---
 
-Portfolio Showcase highlighting selected projects with descriptions and screenshots
+##  Tech Stack
+-  **Next.js (App Router)** – React framework  
+-  **TypeScript** – type safety & maintainability  
+-  **Tailwind CSS v4** – modern utility-first styling with custom design tokens  
+-  **ShadCN UI** – accessible, pre-styled React components  
+-  **Lucide Icons** – consistent iconography  
+-  **React Query + Toasts** – smooth form handling & notifications  
+-  **Deployment** – self-hosted on **Raspberry Pi** with **Nginx & Docker**  
 
-About Me page outlining background, skills, and development philosophy
+---
 
-Contact Page with functional form + external links (LinkedIn, GitHub, email)
+##  Screenshots
 
-Privacy Policy for professionalism and compliance
+<p align="center">
+  <img src="images/Screenshot-portfolio.png" alt="Landing Page Screenshot" width="600" style="border:1px solid black;" />
+</p>
 
-Fully responsive design for desktop and mobile
+<p align="center">
+  <img src="images/Screenshot-portfolio-ost.png" alt="Portfolio Screenshot" width="600" style="border:1px solid black;" />
+</p>
 
-Built with a strong focus on clean code, maintainability, and user-first design
+<p align="center">
+  <img src="images/Screenshot-contact.png" alt="Contact Page Screenshot" width="600" style="border:1px solid black;" />
+</p>
 
-🛠️ Tech Stack
 
-Next.js (App Router) – framework for React applications
+---
 
-TypeScript – type safety and maintainability
+##  Live Site
+[Visit thoernve.dev](https://thoernve.dev)
 
-Tailwind CSS v4 – modern utility-first styling with custom design tokens
+---
 
-ShadCN UI Components – accessible, pre-styled React components
-
-Lucide Icons – simple and consistent icons
-
-React Query & Toasts – smooth form handling and notifications
-
-Deployed on Raspberry Pi with Nginx & Docker (self-hosted)
-
-📷 Screenshots
-Landing Page	Portfolio Example	Contact Form
-
-	
-	
-
-(Replace links with actual screenshots from your site.)
-
-🔗 Live Site
-
-You can explore the live site here:
-👉 https://thoernve.dev
-
-📬 Contact
-
+##  Contact
 Feel free to connect with me:
 
-📧 Email: contact@thoernve.dev
+-  **Email**: [contact@thoernve.dev](mailto:contact@thoernve.dev)  
+-  **LinkedIn**: [linkedin.com/in/thoernve](https://linkedin.com/in/thoernve)  
+-  **GitHub**: [github.com/thoernve](https://github.com/thoernve)  
 
-💼 LinkedIn: linkedin.com/in/thoernve
+---
 
-💻 GitHub: github.com/thoernve
-
-⚠️ Note: The repository code is private. This public README exists as a showcase to provide context for the project.
+##  Note
+The repository code is **private**.  
+This public README exists as a showcase to provide context for the project.
